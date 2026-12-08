@@ -1,0 +1,8 @@
+# Personal or generated audit reports
+reports/security-baseline-*.txt
+
+# Editor / operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
