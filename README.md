@@ -63,17 +63,17 @@ Each run produces a timestamped plain-text report containing:
 
 ### Sample Output
 
-Findings Summary from a real run in a **non-elevated** session on the test machine (hence the `UNAVAILABLE` results):
+Findings Summary from a real run in a **non-elevated** session on the test machine (hence the `UNAVAILABLE` results). Long lines are shortened with `[...]`:
 
 ```text
 === FINDINGS SUMMARY ===
-[INFO] Microsoft Defender: Defender is not active; another antivirus is registered (Bitdefender Antivirus). No protection gap confirmed, but the other product's real state was not independently verified.
-    Recommendation: Confirm in the other product that real-time protection and updates are enabled.
-[OK] Windows Firewall: Firewall is enabled on all profiles. Default inbound action is Block or NotConfigured (the Windows default, which blocks unsolicited inbound connections).
+[INFO] Microsoft Defender: Defender is not active; another antivirus is registered. [...]
+    Recommendation: Confirm in the other product that protection is enabled. [...]
+[OK] Windows Firewall: Firewall is enabled on all profiles. Default inbound action is [...]
 [UNAVAILABLE] BitLocker: Could not read BitLocker status; encryption state is unknown.
 [UNAVAILABLE] Secure Boot: Could not determine Secure Boot state.
-[REVIEW] Local Administrators: 2 enabled user accounts have administrator rights. The account used for this audit is one of them.
-    Recommendation: Keep the minimum number of administrators; use a standard account for daily work and an administrator account only when needed.
+[REVIEW] Local Administrators: 2 enabled user accounts have administrator rights. [...]
+    Recommendation: Keep the minimum number of administrators. [...]
 ```
 
 ## Privacy
